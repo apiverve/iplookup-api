@@ -225,10 +225,10 @@ A real response from the IP Lookup API:
       -96.6962
     ],
     "postalCode": "68512",
-    "accuracyRadius": 20,
+    "accuracyRadius": 10,
     "isEU": false,
     "asn": "AS11427",
-    "asnName": "TWC-11427-TEXAS",
+    "asnName": "TWC-11427-TEXAS - Charter Communications Inc",
     "ipVersion": 4,
     "isPublic": true,
     "reservedType": null,
@@ -245,10 +245,13 @@ A real response from the IP Lookup API:
     ],
     "flag": "🇺🇸",
     "tld": ".us",
-    "utcOffset": "-05:00",
-    "localTime": "2026-10-26T20:28:33-05:00",
-    "isDst": true,
-    "hostname": "syn-173-172-081-020.res.spectrum.com"
+    "utcOffset": "-06:00",
+    "localTime": "2026-12-09T14:50:12-06:00",
+    "isDst": false,
+    "hostname": "syn-173-172-081-020.res.spectrum.com",
+    "isCdnEdge": false,
+    "cdnProvider": null,
+    "cdnNote": null
   }
 }
 ```
