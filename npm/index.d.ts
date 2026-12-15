@@ -54,6 +54,9 @@ declare module '@apiverve/iplookup' {
       localTime:      Date | null;
       isDst:          boolean | null;
       hostname:       null | string;
+      isCDNEdge:      boolean | null;
+      cdnProvider:    null;
+      cdnNote:        null;
   }
   
   interface Currency {
