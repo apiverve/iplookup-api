@@ -118,6 +118,15 @@ namespace APIVerve.API.IPLookup
 
         [JsonProperty("hostname")]
         public string Hostname { get; set; }
+
+        [JsonProperty("isCdnEdge")]
+        public bool? IsCdnEdge { get; set; }
+
+        [JsonProperty("cdnProvider")]
+        public object CdnProvider { get; set; }
+
+        [JsonProperty("cdnNote")]
+        public object CdnNote { get; set; }
     }
 
     public partial class Currency
