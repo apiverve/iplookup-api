@@ -85,6 +85,9 @@ class IplookupData {
   String? localTime;
   bool? isDst;
   String? hostname;
+  bool? isCdnEdge;
+  dynamic cdnProvider;
+  dynamic cdnNote;
 
   IplookupData({
     this.ip,
@@ -116,6 +119,9 @@ class IplookupData {
     this.localTime,
     this.isDst,
     this.hostname,
+    this.isCdnEdge,
+    this.cdnProvider,
+    this.cdnNote,
   });
 
   factory IplookupData.fromJson(Map<String, dynamic> json) => IplookupData(
@@ -148,6 +154,9 @@ class IplookupData {
       localTime: json['localTime'],
       isDst: json['isDst'],
       hostname: json['hostname'],
+      isCdnEdge: json['isCdnEdge'],
+      cdnProvider: json['cdnProvider'],
+      cdnNote: json['cdnNote'],
     );
 }
 
